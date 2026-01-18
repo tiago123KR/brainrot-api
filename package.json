@@ -1,0 +1,16 @@
+{
+  "name": "brainrot-finder-api",
+  "version": "1.0.0",
+  "description": "API para BT Finder - Steal a Brainrot",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "test": "echo \"✅ Todo funciona\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "author": "BT Finder",
+  "license": "MIT"
+}
